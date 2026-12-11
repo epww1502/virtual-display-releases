@@ -1,5 +1,7 @@
 # Virtual Display
 
+소개 페이지: https://epww1502.github.io/virtual-display-releases/
+
 macOS 메뉴바 앱. 일반(비 Retina) 모니터를 가상 HiDPI로 선명하게 쓰고, 외장 모니터 밝기·해상도·배치를 메뉴에서 조절합니다.
 
 이 저장소는 **다운로드 전용**입니다.
